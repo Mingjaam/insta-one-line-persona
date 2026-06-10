@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0f1115">
+    <title>내 인스타 성격을 한 문장으로 | One Line Me</title>
+    <meta name="description" content="복잡한 인스타 분위기를 사람들이 기억할 한 문장으로 압축합니다.">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar" aria-label="서비스 헤더">
+        <a class="brand-mark" href="#start" aria-label="One Line Me 홈">
+          <span class="brand-dot"></span>
+          <span>One Line Me</span>
+        </a>
+        <nav class="top-actions" aria-label="빠른 이동">
+          <a href="#report">리포트</a>
+          <a href="#pricing">가격</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="start">
+          <div class="hero-copy">
+            <span class="eyebrow">한 문장 프로필</span>
+            <h1>내 인스타 성격을 한 문장으로</h1>
+            <p>내 계정을 스쳐 본 사람이 남기는 한 문장.</p>
+            <form class="analysis-form" id="analysisForm">
+              <label for="handleInput">Instagram ID</label>
+              <div class="input-row">
+                <span>@</span>
+                <input id="handleInput" name="handle" type="text" inputmode="text" autocomplete="off" placeholder="your.id" minlength="2" required>
+                <button type="submit">분석 시작</button>
+              </div>
+            </form>
+            <div class="quick-stats" aria-label="분석 범위">
+              <span>댓글</span>
+              <span>DM</span>
+              <span>멘션</span>
+              <span>인사이트</span>
+            </div>
+          </div>
+
+          <div class="visual-stage" aria-label="분석 시각화">
+            <div class="device-frame">
+              <canvas id="analysisCanvas" width="520" height="520"></canvas>
+              <div class="metric-tile">
+                <span>문장 완성도</span>
+                <strong>93%</strong>
+              </div>
+              <div class="feed-strip">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="analysis-panel" id="analysisPanel" aria-live="polite">
+          <div class="analysis-head">
+            <span class="eyebrow">LIVE ANALYSIS</span>
+            <h2 id="analysisTitle">계정 신호를 읽는 중</h2>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-bar"><span id="progressBar"></span></div>
+            <strong id="progressText">0%</strong>
+          </div>
+          <div class="scan-grid" id="scanGrid">
+            <div>프로필 공개 신호 확인</div>
+            <div>최근 게시물 반응 정렬</div>
+            <div>댓글 어조 분류</div>
+            <div>DM/멘션 교차 신호 계산</div>
+            <div>관계 패턴 모델링</div>
+            <div>리포트 카드 생성</div>
+          </div>
+        </section>
+
+        <section class="report-section" id="report">
+          <div class="report-summary">
+            <span class="eyebrow">RESULT</span>
+            <h2 id="reportTitle">겉으로는 가볍지만, 은근히 사람을 안심시키는 계정</h2>
+            <p id="reportBody">사람들은 당신의 계정에서 부담 없는 유머와 작은 위로를 동시에 읽습니다. 오래 남는 문장은 과장보다 여운에서 나옵니다.</p>
+            <div class="tag-row">
+              <span>한 줄 요약</span>
+              <span>여운</span>
+              <span>편안한 유머</span>
+              <span>작은 위로</span>
+            </div>
+          </div>
+
+          <div class="result-grid">
+            
+            <article class="result-card">
+              <span>대표 문장</span>
+              <h3>가볍게 웃기지만 오래 남는 사람</h3>
+              <p>당신의 계정이 남기는 가장 선명한 인상입니다.</p>
+            </article>
+
+            <article class="result-card">
+              <span>대체 문장</span>
+              <h3>말없이 분위기를 바꾸는 사람</h3>
+              <p>사진보다 계정 전체의 결에서 나오는 이미지입니다.</p>
+            </article>
+
+            <article class="result-card">
+              <span>사용처</span>
+              <h3>프로필/소개글</h3>
+              <p>짧은 자기소개나 미디어킷 문장으로 쓰기 좋습니다.</p>
+            </article>
+          </div>
+
+          <div class="signal-board">
+            <h3>분석에 반영된 신호</h3>
+            <ul>
+              <li>캡션 반복 표현 추출</li>
+              <li>댓글의 대표 감정 단어 수집</li>
+              <li>성과 높은 게시물의 톤 통합</li>
+              <li>한 문장 리포트 자동 생성</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="pricing-panel" id="pricing">
+          <div>
+            <span class="eyebrow">UNLOCK</span>
+            <h2>전체 리포트 열기</h2>
+            <p>무료 결과는 핵심만 보여주고, 유료 리포트에서 후보, 근거, 변화, 공유 카드까지 확장합니다.</p>
+          </div>
+          <div class="price-card">
+            <span>오늘의 리포트</span>
+            <strong>단건 2,900원</strong>
+            <button id="copyButton" type="button">결과 문구 복사</button>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script>window.SERVICE_CONFIG = {"title":"내 인스타 성격을 한 문장으로","brand":"One Line Me","label":"한 문장 프로필","subtitle":"복잡한 인스타 분위기를 사람들이 기억할 한 문장으로 압축합니다.","hook":"내 계정을 스쳐 본 사람이 남기는 한 문장.","motif":"sentence","primaryMetric":"문장 완성도","primaryValue":"93","scoreUnit":"%","resultTitle":"겉으로는 가볍지만, 은근히 사람을 안심시키는 계정","resultBody":"사람들은 당신의 계정에서 부담 없는 유머와 작은 위로를 동시에 읽습니다. 오래 남는 문장은 과장보다 여운에서 나옵니다.","tags":["한 줄 요약","여운","편안한 유머","작은 위로"],"signals":["캡션 반복 표현 추출","댓글의 대표 감정 단어 수집","성과 높은 게시물의 톤 통합","한 문장 리포트 자동 생성"],"cards":[["대표 문장","가볍게 웃기지만 오래 남는 사람","당신의 계정이 남기는 가장 선명한 인상입니다."],["대체 문장","말없이 분위기를 바꾸는 사람","사진보다 계정 전체의 결에서 나오는 이미지입니다."],["사용처","프로필/소개글","짧은 자기소개나 미디어킷 문장으로 쓰기 좋습니다."]]};</script>
+    <script src="./script.js"></script>
+  </body>
+</html>
